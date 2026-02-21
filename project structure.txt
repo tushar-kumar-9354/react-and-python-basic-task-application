@@ -1,0 +1,65 @@
+react_python_fullstack/
+│
+├── .gitignore
+├── guide.txt
+├── project-structure.txt
+├── pyproject.toml
+├── README.md
+├── requirements.txt
+│
+├── backend/
+│   ├── .env
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── database.py
+│   ├── main.py
+│   ├── models.py
+│   ├── requirements.txt
+│   ├── schemas.py
+│   │
+│   └── data/
+│       └── tasks.db
+│
+└── frontend/
+    ├── .env
+    ├── .env.production
+    ├── .gitignore
+    ├── .gitkeep
+    ├── bun.lock
+    ├── eslint.config.js
+    ├── index.html
+    ├── package-lock.json
+    ├── package.json
+    ├── postcss.config.js
+    ├── README.md
+    ├── tailwind.config.js
+    ├── vite.config.js
+    │
+    ├── public/
+    │   └── vite.svg
+    │
+    └── src/
+        ├── App.css
+        ├── App.jsx
+        ├── index.css
+        ├── main.jsx
+        │
+        ├── api/
+        │   └── tasks.js
+        │
+        ├── assets/
+        │   ├── react.svg
+        │   └── images/
+        │
+        ├── components/
+        │   ├── TaskFilters.jsx
+        │   ├── TaskForm.jsx
+        │   ├── TaskItem.jsx
+        │   ├── TaskList.jsx
+        │   └── TaskStats.jsx
+        │
+        ├── hooks/
+        │   └── useTasks.js
+        │
+        └── utils/
+            └── dateUtils.js
